@@ -1,6 +1,81 @@
 {
   "initialized": true,
   "items": {
+    "3e642f4bea8078111d97": {
+      "id": "3e642f4bea8078111d97",
+      "source": "Google News · 한국",
+      "title": "KT, 쇼핑몰서 AI 방탈출 게임 진행…NC이스트폴서 무료 운영 - 테크월드",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SzU2Y1ZyUE80YTB6TXFmWXJvY3BLUnlNMUlGR2xPVms4QWZKeVgybnc2bVZTX25XMTB1alJvd05JYXpBTTlYTXJxUTltYkhPYncwb1NYb0JrZjNMNHpMcXB2Y05IRWJT?oc=5",
+      "published_at": "2026-12-07T08:17:45Z",
+      "snippet": "KT, 쇼핑몰서 AI 방탈출 게임 진행…NC이스트폴서 무료 운영 테크월드",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
+    "f9b408b86992c542d6aa": {
+      "id": "f9b408b86992c542d6aa",
+      "source": "AI 활용 갤러리",
+      "title": "진짜 할인 안준거 빡쳐서 환불간다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=226692&list_num=100&page=1",
+      "published_at": "2026-12-07T08:01:19Z",
+      "snippet": "",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 5,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "8f82846a6b48408bc8c5": {
+      "id": "8f82846a6b48408bc8c5",
+      "source": "AI 활용 갤러리",
+      "title": "커서 20$ 크레딧 이거 어디다 쓰지",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=226655&list_num=100&page=2",
+      "published_at": "2026-12-07T07:41:49Z",
+      "snippet": "",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 7,
+      "tags": [
+        "크레딧·혜택"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "d26191c580b1ca3d7ac4": {
+      "id": "d26191c580b1ca3d7ac4",
+      "source": "AI 활용 갤러리",
+      "title": "애들아 미쫀쿠 무료인거 아니",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=226561&list_num=100&page=2",
+      "published_at": "2026-12-07T07:10:02Z",
+      "snippet": "",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "af42ecb8ab84047558db": {
+      "id": "af42ecb8ab84047558db",
+      "source": "AI 활용 갤러리",
+      "title": "챗지피티 프로100 할인 기준 원화결제임?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=226483&list_num=100&page=3",
+      "published_at": "2026-12-07T06:43:06Z",
+      "snippet": "",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 5,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
     "25dd46ab0b0ef6fd8f84": {
       "id": "25dd46ab0b0ef6fd8f84",
       "source": "AI 활용 갤러리",
@@ -54,7 +129,7 @@
       "published_at": "2026-12-06T15:44:04Z",
       "snippet": "블립, 솔라나 카드 API 공개…플랫폼료만 무료 토큰포스트",
       "first_seen": "2026-12-06T17:52:20Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 13,
       "tags": [
         "API·토큰"
@@ -106,6 +181,21 @@
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
     },
+    "2437c6fbf88e60fadb70": {
+      "id": "2437c6fbf88e60fadb70",
+      "source": "Google News · 한국",
+      "title": "국민 무료 AI, '모두의 AI'는 정말로 쓸 만할까? - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BcFlWbkxBenNTa2RJczRuZ0UtRTJLNnRFcHgzOG9sdHhldWNIa3lsMTByMDdxLWVSX1p5OU52cGFla08zczVUVw?oc=5",
+      "published_at": "2026-12-06T13:00:24Z",
+      "snippet": "국민 무료 AI, '모두의 AI'는 정말로 쓸 만할까? 브런치",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
     "3bc6243a9e1cda3fb3d3": {
       "id": "3bc6243a9e1cda3fb3d3",
       "source": "AI 활용 갤러리",
@@ -135,6 +225,21 @@
         "무료정보"
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "c01999e58c6418ba2f0a": {
+      "id": "c01999e58c6418ba2f0a",
+      "source": "Google News · 해외",
+      "title": "Google Stitch: What It Is, Whether It’s Free, and How to Use It - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WeW1uZWlwR09aT1VBY2l3OTdhVlVIejBQRlVaVUttS0Zyc3dzbGtNU3hMRzZqOXJkdFR4NkdZNjc2dGZoOTB1dzVn?oc=5",
+      "published_at": "2026-12-06T06:09:37Z",
+      "snippet": "Google Stitch: What It Is, Whether It’s Free, and How to Use It Fello AI",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
     },
     "3d779c9421ec7cb73a03": {
       "id": "3d779c9421ec7cb73a03",
@@ -189,7 +294,7 @@
       "published_at": "2026-12-06T00:00:00Z",
       "snippet": "Fake MIT Free AI API on GitHub: 1,300 Stars, 1 Red Flag explainx.ai",
       "first_seen": "2026-12-06T17:52:20Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -279,7 +384,7 @@
       "published_at": "2026-12-05T19:06:13Z",
       "snippet": "ChatGPT for Academic Researchers: Free Plus, How to Apply Fello AI",
       "first_seen": "2026-12-06T00:58:01Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -416,7 +521,7 @@
       "published_at": "2026-12-05T13:05:43Z",
       "snippet": "Best Free APIs for Developers in 2026 (AI, Data & More) Quasa.io",
       "first_seen": "2026-12-05T18:59:03Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 13,
       "tags": [
         "API·토큰"
@@ -821,7 +926,7 @@
       "published_at": "2026-12-05T06:06:52Z",
       "snippet": "Claude Guest Pass: How to Get (or Give) a Free Week of Claude Pro Fello AI",
       "first_seen": "2026-12-05T10:41:13Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -836,7 +941,7 @@
       "published_at": "2026-12-05T03:54:19Z",
       "snippet": "Tinsel Alpha: 무료 1M 토큰 스텔스 모델 해설 OrcaRouter",
       "first_seen": "2026-12-05T10:41:13Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -933,6 +1038,21 @@
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
     },
+    "900617bd2ef89bac3053": {
+      "id": "900617bd2ef89bac3053",
+      "source": "Google News · 해외",
+      "title": "Best Free Claude Model in 2026: Sonnet 5.5 vs Haiku Compared - GamsGo",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KNFhEQkxodnc4U3l3dXhGZ3EzUURFQnFRdDNZeVhTTnpaTVdoM2tzWTJLeF8tX3VlRFhJdkNIVEJkandhUjJqMjZxcnhUY29CWmpqVUFHZlY?oc=5",
+      "published_at": "2026-12-04T08:03:03Z",
+      "snippet": "Best Free Claude Model in 2026: Sonnet 5.5 vs Haiku Compared GamsGo",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
     "e512b01a3134a97183d4": {
       "id": "e512b01a3134a97183d4",
       "source": "Google News · 해외",
@@ -941,7 +1061,22 @@
       "published_at": "2026-12-04T08:00:00Z",
       "snippet": "How to Get ChatGPT Plus for Free in 2026 (8 Proven Ways) GamsGo",
       "first_seen": "2026-12-06T17:52:20Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
+    "96a80cb48da9a6d531f2": {
+      "id": "96a80cb48da9a6d531f2",
+      "source": "Google News · 해외",
+      "title": "Best AI Meme Generator: 8 Free Tools and the Prompts That Work - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GU3RfQ0V0c1d3eVdfNHZTY1NjcTU2NjB4Rmp4a2VzQXZoS1Yxb0p4alFXZVdrUU5Kd0RvZDQtUnp4dFRKYjFoN3NmeDlTUlUxX05V?oc=5",
+      "published_at": "2026-12-04T08:00:00Z",
+      "snippet": "Best AI Meme Generator: 8 Free Tools and the Prompts That Work Fello AI",
+      "first_seen": "2026-12-07T08:27:16Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -956,7 +1091,7 @@
       "published_at": "2026-12-04T02:37:58Z",
       "snippet": "Dew Is a Free Mac Browser With Built In AI Agents App Developer Magazine",
       "first_seen": "2026-12-04T10:15:56Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -971,7 +1106,7 @@
       "published_at": "2026-12-04T00:00:00Z",
       "snippet": "Grok for Builders: Free Ultra Tier for Devs (2026) explainx.ai",
       "first_seen": "2026-12-07T00:12:52Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -986,7 +1121,7 @@
       "published_at": "2026-12-03T18:06:32Z",
       "snippet": "REX American Posts Record $1.15 Q3 EPS as 45Z Tax Credits Lift Profit 64% MLQ.ai",
       "first_seen": "2026-12-05T02:05:39Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -1046,7 +1181,7 @@
       "published_at": "2026-12-03T08:00:00Z",
       "snippet": "Best Free AI Website Builders in 2026 Hostinger",
       "first_seen": "2026-11-26T14:29:53Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1076,7 +1211,7 @@
       "published_at": "2026-12-02T23:32:00Z",
       "snippet": "[해설] 정부가 무료로 제공한다는 '모두의 AI'는 무엇인가 솔루션뉴스",
       "first_seen": "2026-12-03T19:59:33Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1121,7 +1256,7 @@
       "published_at": "2026-12-02T15:21:20Z",
       "snippet": "OpenAI Announces Up to $25 Million in AWS Credits Brief IA",
       "first_seen": "2026-12-04T10:15:56Z",
-      "last_seen": "2026-12-06T17:52:20Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -1226,7 +1361,7 @@
       "published_at": "2026-12-02T11:22:38Z",
       "snippet": "아마존, 무료 AI 코딩 도구 에르고 출시…투자한 앤트로픽에 도전장 CoinDesk",
       "first_seen": "2026-12-03T19:59:33Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1241,7 +1376,7 @@
       "published_at": "2026-12-02T08:09:08Z",
       "snippet": "Your AI Free Tier Is Being Farmed: Signup Is the Perimeter Security Boulevard",
       "first_seen": "2026-12-02T18:17:27Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 11,
       "tags": [
         "체험·무료등급"
@@ -1256,7 +1391,7 @@
       "published_at": "2026-12-02T08:00:00Z",
       "snippet": "Is Claude Code Free? Free Ways to Use It in 2026 Fello AI",
       "first_seen": "2026-11-27T05:22:40Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1271,7 +1406,7 @@
       "published_at": "2026-12-02T08:00:00Z",
       "snippet": "Claude Student Discount 2026: Free Routes, No Fake Codes Fello AI",
       "first_seen": "2026-11-28T07:47:19Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 8,
       "tags": [
         "무료정보"
@@ -1301,7 +1436,7 @@
       "published_at": "2026-12-02T08:00:00Z",
       "snippet": "Anthropic Gives Startups Free Claude to Seed Its Next Wave of Customers Channel Insider",
       "first_seen": "2026-12-06T08:51:47Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1332,7 +1467,7 @@
       "published_at": "2026-12-02T00:00:00Z",
       "snippet": "Sakana Startup Program: $1,500 API Credits for Antler Founders explainx.ai",
       "first_seen": "2026-12-06T00:58:01Z",
-      "last_seen": "2026-12-06T00:58:01Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 7,
       "tags": [
         "API·토큰",
@@ -1378,7 +1513,7 @@
       "published_at": "2026-12-01T19:20:54Z",
       "snippet": "Claude Code Pricing 2026: Plans, Costs & Free Tier Guide Fello AI",
       "first_seen": "2026-12-02T18:17:27Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 11,
       "tags": [
         "체험·무료등급"
@@ -1393,7 +1528,7 @@
       "published_at": "2026-12-01T18:05:57Z",
       "snippet": "Try Qualia here! https://app.quadrillion.ai Hi HN! I'm E, the founder of Quadrillion. Prior to this, I was a researcher at Hudson River Trading and Google Research. What I found there: research taste — the ability to come up with good research ideas — trumps everything else. Even as agents have gotten extremely good at execution, real, creative research still remains mostly out of hand for them, precisely because they have trouble coming up with truly novel ideas. We built a platform called Qual",
       "first_seen": "2026-12-01T23:13:02Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1468,7 +1603,7 @@
       "published_at": "2026-12-01T17:06:07Z",
       "snippet": "OpenAI, 크레딧과 엔지니어링 지원으로 AWS 사이버 보안 접근성 확대 Unite.AI",
       "first_seen": "2026-12-01T23:13:02Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -1603,7 +1738,7 @@
       "published_at": "2026-12-01T08:00:00Z",
       "snippet": "Cursor Student Discount 2026: What Changed for Students Fello AI",
       "first_seen": "2026-12-06T08:51:47Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 5,
       "tags": [
         "무료정보"
@@ -1618,7 +1753,7 @@
       "published_at": "2026-12-01T06:23:22Z",
       "snippet": "CrowdStrike Charlotte AI: 트리아지, 크레딧 및 한도 OrcaRouter",
       "first_seen": "2026-12-01T23:13:02Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -1738,7 +1873,7 @@
       "published_at": "2026-11-30T14:38:30Z",
       "snippet": "tldr; Folio is a shared drive that can also run web apps that are stored on it. Check out this 12 min demo here: https://www.usefolio.ai/docs/demo and a quick 1.5min video overview on the landing page here: https://www.usefolio.ai/ . We’re giving it out for free for now (until we can’t stomach the compute bill). We are affiliate marketers, and we build a lot of one-off tools for creating videos with AI. Our tools and files ended up scattered across git repos, local computers, cloud drives, AI ar",
       "first_seen": "2026-12-01T04:15:01Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -2460,7 +2595,7 @@
       "published_at": "2026-11-28T23:00:24Z",
       "snippet": "Hi everyone Yesterday on ShowHn there was a live prediction market pachinko demo which was ace. I’ve been working on something similar. My one has two AI-controlled sushi wrestlers. I have no idea why. Fights are live and determined by seed server side. You start with free play credits and can buy or sell shares just like in Polymarket ( but its like fake money) in either wrestler as the odds move. There are also replays so you can see how the odds moved during a comeback or just for fun. Please",
       "first_seen": "2026-11-29T03:44:54Z",
-      "last_seen": "2026-12-07T00:12:52Z",
+      "last_seen": "2026-12-07T08:27:16Z",
       "score": 10,
       "tags": [
         "크레딧·혜택"
@@ -3032,8 +3167,8 @@
       "published_at": null,
       "snippet": "odels * {% icon name=\"check_circle\" /%} Free input & output tokens * {% icon name=\"check_circle\" /%} Google AI Studio access * {% icon name=\"check_circle\" /%} Content used to improve our products{% sup %}[*](/docs/terms){% /su",
       "first_seen": "2026-11-27T15:36:44Z",
-      "last_seen": "2026-12-07T00:12:52Z",
-      "verified_at": "2026-12-07T00:12:25Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "verified_at": "2026-12-07T08:26:49Z",
       "verification": "official_page_text_only",
       "score": 9,
       "tags": [
@@ -3049,8 +3184,8 @@
       "published_at": null,
       "snippet": "ocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for a",
       "first_seen": "2026-11-27T15:36:44Z",
-      "last_seen": "2026-12-07T00:12:52Z",
-      "verified_at": "2026-12-07T00:12:26Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "verified_at": "2026-12-07T08:26:50Z",
       "verification": "official_page_text_only",
       "score": 13,
       "tags": [
@@ -3291,8 +3426,8 @@
       "published_at": null,
       "snippet": "py page The :free variant allows you to access free versions of models on OpenRouter. Usage Append :free to the ID of a model that has a free entry. :free is a catalog variant , so the free version appears as its own entry in the",
       "first_seen": "2026-11-27T05:22:40Z",
-      "last_seen": "2026-12-07T00:12:52Z",
-      "verified_at": "2026-12-07T00:12:28Z",
+      "last_seen": "2026-12-07T08:27:16Z",
+      "verified_at": "2026-12-07T08:26:51Z",
       "verification": "official_page_text_only",
       "score": 6,
       "tags": [
@@ -3630,143 +3765,8 @@
         "무료정보"
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "f0db3926a3d6f0d92131": {
-      "id": "f0db3926a3d6f0d92131",
-      "source": "AI 활용 갤러리",
-      "title": "ㅅㅂ 낼 블프 할인인거 알았으면 유독 가입 안할껄",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=206674&list_num=100&page=2",
-      "published_at": "2026-11-26T12:56:24Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T14:29:53Z",
-      "last_seen": "2026-11-26T14:29:53Z",
-      "score": 5,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "f01f6e26af0ab6c16940": {
-      "id": "f01f6e26af0ab6c16940",
-      "source": "AI 활용 갤러리",
-      "title": "구글한테는 쌀먹한다고 깝치지마라 ㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=206608&list_num=100&page=3",
-      "published_at": "2026-11-26T12:17:33Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T14:29:53Z",
-      "last_seen": "2026-11-26T14:29:53Z",
-      "score": 10,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "5cca177309167f4860b1": {
-      "id": "5cca177309167f4860b1",
-      "source": "Google News · 한국",
-      "title": "[Pocus 심층 진단 기획] EBS AI이솦 개설… 무료 초등 AI 교육, 아이 혼자 바로 쓸 수 있나 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKSWlUQWVJemNERjdoREM0dGM2Y21fSENiZkFHN1FIWVB0blN0MkpZdWJ0QmVOSFZUQ3I0c0tBVjFrWGdwaHFyVjE5Tk85bFpZVG9n?oc=5",
-      "published_at": "2026-11-26T08:00:00Z",
-      "snippet": "[Pocus 심층 진단 기획] EBS AI이솦 개설… 무료 초등 AI 교육, 아이 혼자 바로 쓸 수 있나 유스연합",
-      "first_seen": "2026-11-28T22:48:04Z",
-      "last_seen": "2026-12-01T23:13:02Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
-    },
-    "f1720334243d84f6614d": {
-      "id": "f1720334243d84f6614d",
-      "source": "Google News · 한국",
-      "title": "챗GPT·제미나이·클로드 무료 실습…EBS, 전 국민 AI 학습 플랫폼 ‘AI이솦’ 26일 개통 - 피앤피뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkUW5MZXFQaVZtc2d2R2RxRWZPaUZ4SlRLOTdidGQ5S0ZsQlNibWZNXzRGcmN5X2VZTzlIVjI1RlBmaDcybjQwMDhaS0l2R1hPVm1sSUl5aEFpM2JaVlE?oc=5",
-      "published_at": "2026-11-26T05:09:30Z",
-      "snippet": "챗GPT·제미나이·클로드 무료 실습…EBS, 전 국민 AI 학습 플랫폼 ‘AI이솦’ 26일 개통 피앤피뉴스",
-      "first_seen": "2026-11-26T14:29:53Z",
-      "last_seen": "2026-12-02T18:17:27Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
-    },
-    "39a75edd8d0756aa4b17": {
-      "id": "39a75edd8d0756aa4b17",
-      "source": "AI 활용 갤러리",
-      "title": "프로50% 할인 1년해놨는데 제미나이 울트라 업그레이드 하면 손해네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=205664&list_num=100&page=1",
-      "published_at": "2026-11-26T04:07:26Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T04:24:44Z",
-      "last_seen": "2026-11-26T04:24:44Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "224c9aac94e9fab3341d": {
-      "id": "224c9aac94e9fab3341d",
-      "source": "AI 활용 갤러리",
-      "title": "작년엔 학쫀쿠로 젬프로 무료였는데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=205598&list_num=100&page=2",
-      "published_at": "2026-11-26T03:41:39Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T04:24:44Z",
-      "last_seen": "2026-11-26T04:24:44Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "bf26b18cb2790b1c8482": {
-      "id": "bf26b18cb2790b1c8482",
-      "source": "AI 활용 갤러리",
-      "title": "잘못 할인 적용 -> 걍 사용량 인하 아님?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=205580&list_num=100&page=2",
-      "published_at": "2026-11-26T03:35:48Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T04:24:44Z",
-      "last_seen": "2026-11-26T04:24:44Z",
-      "score": 5,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "45c92d3bba61da4281b4": {
-      "id": "45c92d3bba61da4281b4",
-      "source": "AI 활용 갤러리",
-      "title": "VPN에 뭐 쓸까? 프로톤 무료 사용하고 있음",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=205575&list_num=100&page=2",
-      "published_at": "2026-11-26T03:35:07Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T04:24:44Z",
-      "last_seen": "2026-11-26T04:24:44Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "ab6814b96aa9d1cc3d9e": {
-      "id": "ab6814b96aa9d1cc3d9e",
-      "source": "AI 활용 갤러리",
-      "title": "어차피 48개월 동안 4계정 무료임",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=205505&list_num=100&page=2",
-      "published_at": "2026-11-26T03:18:00Z",
-      "snippet": "",
-      "first_seen": "2026-11-26T04:24:44Z",
-      "last_seen": "2026-11-26T04:24:44Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
     }
   },
   "notified": [],
-  "last_checked": "2026-12-07T00:12:52Z"
+  "last_checked": "2026-12-07T08:27:16Z"
 }
