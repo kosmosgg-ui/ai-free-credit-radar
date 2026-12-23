@@ -1,6 +1,36 @@
 {
   "initialized": true,
   "items": {
+    "9e1866e7decfae22d7e3": {
+      "id": "9e1866e7decfae22d7e3",
+      "source": "AI 활용 갤러리",
+      "title": "크리스마스 이벤트 준비 착실히 진행중",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=270283&list_num=100&page=1",
+      "published_at": "2026-12-23T07:03:34Z",
+      "snippet": "",
+      "first_seen": "2026-12-23T07:52:22Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "score": 5,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "23000c4aefe6147aeeea": {
+      "id": "23000c4aefe6147aeeea",
+      "source": "AI 활용 갤러리",
+      "title": "너네 70% 할인이라면 그냥 하냐?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=270201&list_num=100&page=2",
+      "published_at": "2026-12-23T06:28:19Z",
+      "snippet": "",
+      "first_seen": "2026-12-23T07:52:22Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "score": 5,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
     "84cdc3b570152f02f3bd": {
       "id": "84cdc3b570152f02f3bd",
       "source": "AI 활용 갤러리",
@@ -69,7 +99,7 @@
       "published_at": "2026-12-22T21:38:35Z",
       "snippet": "I can't use OpenAI, they will steal my work. I can't use Anthropic anymore, they will sabotage my work. I used to pay for Anthropic but the variability in quality of outputs put me off of paying them. I'm trying to use Gemini and it's incapable of accomplishing any real task (on the free tier). Trying to use these AI products as tools is like having a calculator that works sometimes and other times fails miserably in unexpected ways. I'm fortunate enough to have a powerful local setup but there ",
       "first_seen": "2026-12-23T01:23:55Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 11,
       "tags": [
         "체험·무료등급"
@@ -99,8 +129,8 @@
       "published_at": null,
       "snippet": "I. * Limited access to certain models * Free input & output tokens * Google AI Studio access * Content used to improve our products[*](/docs/terms) [Get started for Free](https://aistudio.google.com) Paid For production applic",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-23T01:23:55Z",
-      "verified_at": "2026-12-23T01:23:33Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "verified_at": "2026-12-23T07:51:51Z",
       "verification": "official_page_text_only",
       "score": 9,
       "tags": [
@@ -116,8 +146,8 @@
       "published_at": null,
       "snippet": "ocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for a",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-23T01:23:55Z",
-      "verified_at": "2026-12-23T01:23:34Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "verified_at": "2026-12-23T07:51:53Z",
       "verification": "official_page_text_only",
       "score": 13,
       "tags": [
@@ -194,7 +224,7 @@
       "published_at": "2026-12-22T15:27:48Z",
       "snippet": "Emergent AI Review: Is It Free, Safe and Worth It? Buttondown",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -511,8 +541,8 @@
       "published_at": null,
       "snippet": "py page The :free variant allows you to access free versions of models on OpenRouter. Usage Append :free to the ID of a model that has a free entry. :free is a catalog variant , so the free version appears as its own entry in the",
       "first_seen": "2026-12-22T00:34:19Z",
-      "last_seen": "2026-12-23T01:23:55Z",
-      "verified_at": "2026-12-23T01:23:35Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "verified_at": "2026-12-23T07:51:54Z",
       "verification": "official_page_text_only",
       "score": 6,
       "tags": [
@@ -588,7 +618,7 @@
       "published_at": "2026-12-21T23:31:57Z",
       "snippet": "무료 클로드가 오퍼스 5.5 넘었다…‘소네트 5.6’ 코인리더스",
       "first_seen": "2026-12-22T00:34:19Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -618,7 +648,7 @@
       "published_at": "2026-12-21T19:16:21Z",
       "snippet": "구글, 앤티그래비티 앱 출시…무료 계정도 원격 작업 지원 토큰포스트",
       "first_seen": "2026-12-22T00:34:19Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -663,7 +693,7 @@
       "published_at": "2026-12-21T17:25:55Z",
       "snippet": "Bria Upscaler Exact vs Real-ESRGAN: API vs 무료 로컬 OrcaRouter",
       "first_seen": "2026-12-21T17:55:14Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -693,7 +723,7 @@
       "published_at": "2026-12-21T17:24:21Z",
       "snippet": "브리아 업스케일러 Exact vs 매그니피크 AI: 이미지당 API vs 크레딧 스위트 OrcaRouter",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 7,
       "tags": [
         "API·토큰",
@@ -724,7 +754,7 @@
       "published_at": "2026-12-21T17:08:50Z",
       "snippet": "브리아 업스케일 엑시트 vs 업스케일: 무료 로컬 또는 유료 API? OrcaRouter",
       "first_seen": "2026-12-21T17:55:14Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -785,7 +815,7 @@
       "published_at": "2026-12-21T12:24:05Z",
       "snippet": "SeeGen AI Launches Seedance 2.6 API with Free Trial and Native 4K Support openPR.com",
       "first_seen": "2026-12-21T17:55:14Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 8,
       "tags": [
         "API·토큰",
@@ -802,6 +832,21 @@
       "snippet": "Is Claude Code Free? Free Ways to Use It in 2026 Fello AI",
       "first_seen": "2026-12-17T07:17:58Z",
       "last_seen": "2026-12-23T01:23:55Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
+    "327dc35b5e739f3aee0e": {
+      "id": "327dc35b5e739f3aee0e",
+      "source": "Google News · 해외",
+      "title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
+      "published_at": "2026-12-21T08:00:00Z",
+      "snippet": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
+      "first_seen": "2026-12-16T18:56:49Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -861,7 +906,7 @@
       "published_at": "2026-12-21T06:04:14Z",
       "snippet": "해외 연수부터 챗GPT 무료 이용까지…충남대, AI 신입생 지원 타임뉴스",
       "first_seen": "2026-12-21T07:55:11Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -891,7 +936,7 @@
       "published_at": "2026-12-21T01:15:21Z",
       "snippet": "빅테크 AI 에이전트 무료 공세…소비자 접점 선점 경쟁 격화 서울경제",
       "first_seen": "2026-12-21T07:55:11Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1071,7 +1116,7 @@
       "published_at": "2026-12-20T09:00:00Z",
       "snippet": "공짜로 풀린 ‘AI 비서’, 뒷단엔 토큰 청구서… 무료 AI 이대로 괜찮을까 이코노미톡뉴스",
       "first_seen": "2026-12-20T14:32:43Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -1281,7 +1326,7 @@
       "published_at": "2026-12-19T16:05:56Z",
       "snippet": "",
       "first_seen": "2026-12-19T19:50:08Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 17,
       "tags": [
         "크레딧·혜택"
@@ -1423,21 +1468,6 @@
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
     },
-    "327dc35b5e739f3aee0e": {
-      "id": "327dc35b5e739f3aee0e",
-      "source": "Google News · 해외",
-      "title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSGoyTkZPOWtOb0xLUld6QTBoamp3MGg0b2pjcURBaXk2dllWN3B6SlNvYUMxZzdIUnM2UG5JRlVvcDhoY1QxcVlBVQ?oc=5",
-      "published_at": "2026-12-19T08:00:00Z",
-      "snippet": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them Fello AI",
-      "first_seen": "2026-12-16T18:56:49Z",
-      "last_seen": "2026-12-23T01:23:55Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
-    },
     "32282a794fd3720d48ba": {
       "id": "32282a794fd3720d48ba",
       "source": "Google News · 해외",
@@ -1446,7 +1476,7 @@
       "published_at": "2026-12-19T08:00:00Z",
       "snippet": "Is Google Gemini Free? Gemini AI Free Version Explained (2026) Fello AI",
       "first_seen": "2026-12-16T08:04:24Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1838,7 +1868,7 @@
       "published_at": "2026-12-18T08:00:00Z",
       "snippet": "Free ChatGPT Astra: 7 Legit Ways to Get GPT-6.3 Astra GamsGo",
       "first_seen": "2026-12-16T18:56:49Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1868,7 +1898,7 @@
       "published_at": "2026-12-18T08:00:00Z",
       "snippet": "Gemini Student Offer: Free AI Pro or Plus Year, Ends Dec 31 Fello AI",
       "first_seen": "2026-12-20T14:32:43Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1883,7 +1913,7 @@
       "published_at": "2026-12-18T08:00:00Z",
       "snippet": "Google AI Studio: What It Is, What Is Free, How to Use It Fello AI",
       "first_seen": "2026-12-09T04:47:16Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1943,7 +1973,7 @@
       "published_at": "2026-12-18T03:58:29Z",
       "snippet": "How to Get Gemini 4 Neon Free in 2026 (7 Official Methods) GamsGo",
       "first_seen": "2026-12-20T18:51:56Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -2528,7 +2558,7 @@
       "published_at": "2026-12-17T03:06:26Z",
       "snippet": "",
       "first_seen": "2026-12-17T07:17:58Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 11,
       "tags": [
         "체험·무료등급"
@@ -2543,7 +2573,7 @@
       "published_at": "2026-12-17T01:06:30Z",
       "snippet": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA. The concept is simple: it is a space for employees with a confirmed company account to chat",
       "first_seen": "2026-12-17T07:17:58Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -2580,6 +2610,21 @@
       ],
       "credibility": "뉴스 검색 결과 · 공식 확인 필요"
     },
+    "196078b74bb2f7abcb30": {
+      "id": "196078b74bb2f7abcb30",
+      "source": "Google News · 한국",
+      "title": "Gemini Live 1 vs Sesame Preview: 두 가지 무료 음성, 하나의 API - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02TXhHZWZ5WUMtcnZyaWdJZ2ZHTk1pOHU4TG4xNDdIT0RMSm0xbWYwX0x3OUJqdTltYnpySGx5UjAxSk1EcUNwZVVtelBvVnM3X1d0d3I4ZDVsT0pyaG9SRDJ1ckFfLUF2WUlibkc4S1p3Sms?oc=5",
+      "published_at": "2026-12-17T01:05:45Z",
+      "snippet": "Gemini Live 1 vs Sesame Preview: 두 가지 무료 음성, 하나의 API OrcaRouter",
+      "first_seen": "2026-12-23T07:52:22Z",
+      "last_seen": "2026-12-23T07:52:22Z",
+      "score": 6,
+      "tags": [
+        "API·토큰"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
     "4b761605f75fd3a5518c": {
       "id": "4b761605f75fd3a5518c",
       "source": "Google News · 한국",
@@ -2588,7 +2633,7 @@
       "published_at": "2026-12-17T01:03:37Z",
       "snippet": "Gemini Live 1, Gemini 앱에서 무료로 제공: Duplex 1은 API 전용으로 유지 OrcaRouter",
       "first_seen": "2026-12-21T17:55:14Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -2874,7 +2919,7 @@
       "published_at": "2026-12-16T08:00:00Z",
       "snippet": "Best Free AI Website Builders in 2026 Hostinger",
       "first_seen": "2026-11-26T14:29:53Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -2919,7 +2964,7 @@
       "published_at": "2026-12-16T08:00:00Z",
       "snippet": "클로드 학생 할인: 2026년 합법적으로 절약하는 방법 GamsGo",
       "first_seen": "2026-12-19T23:01:07Z",
-      "last_seen": "2026-12-23T01:23:55Z",
+      "last_seen": "2026-12-23T07:52:22Z",
       "score": 5,
       "tags": [
         "무료정보"
@@ -3724,54 +3769,8 @@
         "크레딧·혜택"
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "a8379039dec35a65c023": {
-      "id": "a8379039dec35a65c023",
-      "source": "Google News · 해외",
-      "title": "ChatGPT Credits: What They Cost and How They Work - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TeXRKU3cxeGVxa1dRRXBxSjhDS2xVc0pNdHBLOUtEeEdfRHQ1N1BmX3ZRVmFNaktOaUlleWljVnRqYWZZb3BKM3N5ZkY?oc=5",
-      "published_at": "2026-12-12T08:00:00Z",
-      "snippet": "ChatGPT Credits: What They Cost and How They Work Fello AI",
-      "first_seen": "2026-12-12T09:35:37Z",
-      "last_seen": "2026-12-19T05:10:14Z",
-      "score": 7,
-      "tags": [
-        "크레딧·혜택"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
-    },
-    "df608b15bff60863b65e": {
-      "id": "df608b15bff60863b65e",
-      "source": "Google News · 해외",
-      "title": "Claude Code Pricing 2026: Plans, Costs & Free Tier Guide - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WR0owTHpSUVJuU2dpS3JZUzZuTm5UTG9LZWxERU5lV3ZOVVNIdncxU29LZ2VvTGJtd3p6aUZWbDNRbGpFNjkxVHJ5c0gxd3FZZmc?oc=5",
-      "published_at": "2026-12-12T08:00:00Z",
-      "snippet": "Claude Code Pricing 2026: Plans, Costs & Free Tier Guide Fello AI",
-      "first_seen": "2026-12-02T18:17:27Z",
-      "last_seen": "2026-12-19T05:10:14Z",
-      "score": 11,
-      "tags": [
-        "체험·무료등급"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
-    },
-    "8aac30739ed6457cf1dc": {
-      "id": "8aac30739ed6457cf1dc",
-      "source": "Google News · 해외",
-      "title": "Kiro vs Claude Code: $20 Plans, 1,000 Credits vs Tokens - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBiQmdkeU5NaXMxbC05a1plVHhXOHlsZDdKYlBoN242bE4zTmMtYUU1YlJKdWpqUGI3eE5rdDY3cmo5VXcwa1lvMkh3VExxSHhXdnVXSFRZZEw1NlJqSUJ1ckVHWUY1NndyQ0htTXFuNjJ5UXZaSld4S3FMZVBIenU0NzhnNFE?oc=5",
-      "published_at": "2026-12-12T05:11:09Z",
-      "snippet": "Kiro vs Claude Code: $20 Plans, 1,000 Credits vs Tokens shattered.io",
-      "first_seen": "2026-12-12T09:35:37Z",
-      "last_seen": "2026-12-18T02:18:31Z",
-      "score": 7,
-      "tags": [
-        "API·토큰",
-        "크레딧·혜택"
-      ],
-      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
     }
   },
   "notified": [],
-  "last_checked": "2026-12-23T01:23:55Z"
+  "last_checked": "2026-12-23T07:52:22Z"
 }
