@@ -1,6 +1,51 @@
 {
   "initialized": true,
   "items": {
+    "c2bd5d467da3210707a2": {
+      "id": "c2bd5d467da3210707a2",
+      "source": "AI 활용 갤러리",
+      "title": "디플로이(하이브) 쌀먹너프는 치명적이었다.",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=286130&list_num=100&page=1",
+      "published_at": "2026-12-29T09:34:23Z",
+      "snippet": "",
+      "first_seen": "2026-12-29T10:02:18Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "score": 10,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "e8f0d3bdb9f1d469f17a": {
+      "id": "e8f0d3bdb9f1d469f17a",
+      "source": "AI 활용 갤러리",
+      "title": "모두의 ai 실험실 쌀먹 안내 감사합니다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=286117&list_num=100&page=1",
+      "published_at": "2026-12-29T09:28:51Z",
+      "snippet": "",
+      "first_seen": "2026-12-29T10:02:18Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "score": 11,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
+    "590ee88666261c7b7ff8": {
+      "id": "590ee88666261c7b7ff8",
+      "source": "AI 활용 갤러리",
+      "title": "듀엣코드 무료체험 결제우회방법 알려줘",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=286071&list_num=100&page=2",
+      "published_at": "2026-12-29T09:07:12Z",
+      "snippet": "",
+      "first_seen": "2026-12-29T10:02:18Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "score": 11,
+      "tags": [
+        "체험·무료등급"
+      ],
+      "credibility": "커뮤니티 제보 · 검증 필요"
+    },
     "740dba5063434d387bc5": {
       "id": "740dba5063434d387bc5",
       "source": "Google News · 한국",
@@ -220,7 +265,7 @@
       "published_at": "2026-12-28T10:36:51Z",
       "snippet": "I have made this tool to help finding bugs on schematics. It started as a tool for myself when I realized that the netlist is good for being processed by LLMs - especially when it works with component datasheets retrival. I have improved DiodeBug by benchmarking it vs real circuits engineer-verified. There's also a web version with a free review for a quick test https://diodebug.com/ Current known limitations: - some findings can appear multiple times - there are some false positives in review's",
       "first_seen": "2026-12-28T19:00:09Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -415,7 +460,7 @@
       "published_at": "2026-12-27T16:02:00Z",
       "snippet": "[2026년 최고의 AI 영상 생성기 10선, 가격 기준 비교…\"힉스필드 종합 1위\"] 무료로 시작하려면 구글 플로우의 일일 크레딧, 파이어플라이의 제한적 무료 일일 생성, 힉스필드 무료 플랜을 활용하는 것이 좋다 AI넷",
       "first_seen": "2026-12-28T01:05:03Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 10,
       "tags": [
         "크레딧·혜택"
@@ -550,7 +595,7 @@
       "published_at": "2026-12-27T07:54:52Z",
       "snippet": "Cursor Student Discount 2026: What Changed for Students Fello AI",
       "first_seen": "2026-12-28T19:00:09Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 5,
       "tags": [
         "무료정보"
@@ -640,7 +685,7 @@
       "published_at": "2026-12-27T04:12:56Z",
       "snippet": "I have been building software for 20+ years, and lately I have found myself competing with a lot of \"vibe-coded\" projects and seemingly omniscient (and free) personal AI agents like Muse. Fortunately, there's still something AI agents can't do: individuals and businesses have access to information that isn't readily available to them, and can provide in-depth analysis and take actions in the real world, like a plumber squeezing you in tomorrow. For example, an AI agent can remind you to take out",
       "first_seen": "2026-12-27T09:27:51Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -985,7 +1030,7 @@
       "published_at": "2026-12-26T08:52:52Z",
       "snippet": "ElevenLabs Pricing 2026: Plans, Credits, API & Real Cost Per Minute Fello AI",
       "first_seen": "2026-12-24T21:34:13Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 7,
       "tags": [
         "API·토큰",
@@ -1016,7 +1061,7 @@
       "published_at": "2026-12-26T08:00:00Z",
       "snippet": "Kimi Pricing 2026: Plans, API Costs & Free Tier Fello AI",
       "first_seen": "2026-12-12T09:35:37Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 11,
       "tags": [
         "API·토큰",
@@ -1032,7 +1077,7 @@
       "published_at": "2026-12-26T08:00:00Z",
       "snippet": "Gemini Student Offer: Free AI Pro or Plus Year, Ends Dec 31 Fello AI",
       "first_seen": "2026-12-28T19:00:09Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1047,7 +1092,7 @@
       "published_at": "2026-12-26T08:00:00Z",
       "snippet": "Anthropic Gives Startups Free Claude to Seed Its Next Wave of Customers Channel Insider",
       "first_seen": "2026-12-29T02:24:23Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1092,7 +1137,7 @@
       "published_at": "2026-12-26T07:37:35Z",
       "snippet": "Serious Games Week is a free package consisting of Poker, Ultimate, Kramnik chess, Go, Bridge, sim racing and a combat flight sim, each with sparring partners, real-time analysis and stats, and optional LLM hooks. Downloads for linux, mac and windows are provided, 10 GB disk space recommended. These games run locally, thus no signup, no internet needed at all to play solo or multiplayer on one PC. Multiplayer on local network and/or internet is also provided, though not well tested. The emphasis",
       "first_seen": "2026-12-26T08:38:43Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -1512,7 +1557,7 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "Gemini Omni Flash Video Model: Price, Free Access, Limits Fello AI",
       "first_seen": "2026-12-12T09:35:37Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1527,7 +1572,7 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "Best Free AI Models 2026: What's Free and Where to Use It Fello AI",
       "first_seen": "2026-12-25T16:34:59Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1542,7 +1587,7 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "Is Google Gemini Free? Gemini AI Free Version Explained (2026) Fello AI",
       "first_seen": "2026-12-16T08:04:24Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1557,7 +1602,7 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "Gemini Pricing 2026: Free, Plus, Pro, Ultra & API Costs Fello AI",
       "first_seen": "2026-12-22T14:59:50Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "API·토큰"
@@ -1587,7 +1632,7 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "2027 클로드 프로 무료로 쓰는 법 9가지 (최대 1년) GamsGo",
       "first_seen": "2026-12-27T21:02:14Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1602,7 +1647,22 @@
       "published_at": "2026-12-25T08:00:00Z",
       "snippet": "Best Free AI Voice Generator & Text to Speech (2026) Fello AI",
       "first_seen": "2026-12-28T08:05:45Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "score": 6,
+      "tags": [
+        "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
+    "cddf4663a17c60bf84cd": {
+      "id": "cddf4663a17c60bf84cd",
+      "source": "Google News · 해외",
+      "title": "ChatGPT for Academic Researchers: Free Plus, How to Apply - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SRkdLcGJvMnFXR21CNVdlTkxiTUZhdmZoclM4MVh2cnFpcEZHc0JYXzRRUk94Zmt5Q29pSUg5OXJuSnRTc2dHbnhqekJ5VFBoNEl2TkZNeHN6aHpRZ2hrS1p5TQ?oc=5",
+      "published_at": "2026-12-25T08:00:00Z",
+      "snippet": "ChatGPT for Academic Researchers: Free Plus, How to Apply Fello AI",
+      "first_seen": "2026-12-29T10:02:18Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1632,7 +1692,7 @@
       "published_at": "2026-12-25T04:25:32Z",
       "snippet": "독감 AI : Kantesti의 무료 인플루엔자(독감) 체크 작동 방식 Kantesti - AI Blood Test Analyzer",
       "first_seen": "2026-12-25T08:59:53Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -1677,7 +1737,7 @@
       "published_at": "2026-12-25T00:15:00Z",
       "snippet": "AI Agent Business Data Enrichment API Guide: Sprouts Data Details MCP-Native Access, Structured JSON Records, total_is_estimate Coverage Flags, Lookups at $0.01 per Value Found and Free Signup Credits GlobeNewswire",
       "first_seen": "2026-12-25T01:51:28Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 10,
       "tags": [
         "API·토큰",
@@ -1738,7 +1798,7 @@
       "published_at": "2026-12-24T20:04:20Z",
       "snippet": "Free AI Courses, Credits and Tools (Checked Every Week) FourWeekMBA",
       "first_seen": "2026-12-25T16:34:59Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 10,
       "tags": [
         "크레딧·혜택"
@@ -1963,10 +2023,25 @@
       "published_at": "2026-12-24T08:00:00Z",
       "snippet": "코로나19 AI: Kantesti의 무료 COVID-19 체크 작동 방식 Kantesti - AI Blood Test Analyzer",
       "first_seen": "2026-12-29T02:24:23Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
+      ],
+      "credibility": "뉴스 검색 결과 · 공식 확인 필요"
+    },
+    "81b5f13aab3d2193aea5": {
+      "id": "81b5f13aab3d2193aea5",
+      "source": "Google News · 해외",
+      "title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc1VVdDdvczk1c3FiYllxSzlzbzgtOUU2RmVjNWZJczRuSU9mbEt1TlY3bnZERF9PTHBoaWpwNDZyeUdKVmtpbnYwcFNBZw?oc=5",
+      "published_at": "2026-12-24T08:00:00Z",
+      "snippet": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free Fello AI",
+      "first_seen": "2026-12-29T10:02:18Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "score": 6,
+      "tags": [
+        "API·토큰"
       ],
       "credibility": "뉴스 검색 결과 · 공식 확인 필요"
     },
@@ -2173,7 +2248,7 @@
       "published_at": "2026-12-23T22:45:16Z",
       "snippet": "[AI 활용팁] 엔비디아 네모트론 모델 비교와 무료 API 사용법 AI 매터스",
       "first_seen": "2026-12-24T01:56:15Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 13,
       "tags": [
         "API·토큰"
@@ -2398,7 +2473,7 @@
       "published_at": "2026-12-23T08:57:03Z",
       "snippet": "10 Best Free AI Voice Generators: Tested and Ranked in 2026 Techiexpert.com",
       "first_seen": "2026-12-27T02:34:25Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -2549,8 +2624,8 @@
       "published_at": null,
       "snippet": "I. * Limited access to certain models * Free input & output tokens * Google AI Studio access * Content used to improve our products[*](/docs/terms) [Get started for Free](https://aistudio.google.com) Paid For production applic",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-29T02:24:23Z",
-      "verified_at": "2026-12-29T02:24:00Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "verified_at": "2026-12-29T10:01:34Z",
       "verification": "official_page_text_only",
       "score": 9,
       "tags": [
@@ -2566,8 +2641,8 @@
       "published_at": null,
       "snippet": "ocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for a",
       "first_seen": "2026-12-22T20:51:31Z",
-      "last_seen": "2026-12-29T02:24:23Z",
-      "verified_at": "2026-12-29T02:24:02Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "verified_at": "2026-12-29T10:01:35Z",
       "verification": "official_page_text_only",
       "score": 13,
       "tags": [
@@ -2598,7 +2673,7 @@
       "published_at": "2026-12-22T18:05:00Z",
       "snippet": "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits Business Insider",
       "first_seen": "2026-12-23T01:23:55Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 10,
       "tags": [
         "API·토큰",
@@ -2644,7 +2719,7 @@
       "published_at": "2026-12-22T17:14:28Z",
       "snippet": "OpenRouter lets AI agents buy credits through the Machine Payments Protocol Crypto Briefing",
       "first_seen": "2026-12-23T15:47:50Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -2659,7 +2734,7 @@
       "published_at": "2026-12-22T16:12:29Z",
       "snippet": "OpenAI reportedly offers ChatGPT Business $5 weekly credits per seat for training data Crypto Briefing",
       "first_seen": "2026-12-23T15:47:50Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -2765,7 +2840,7 @@
       "published_at": "2026-12-22T13:28:49Z",
       "snippet": "7 Free Courses to Learn AI Engineering Over the Holiday Break KDnuggets",
       "first_seen": "2026-12-22T14:59:50Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 6,
       "tags": [
         "무료정보"
@@ -2795,7 +2870,7 @@
       "published_at": "2026-12-22T12:13:52Z",
       "snippet": "AI Startup Credits 2027: Every Program Compared Causo.ai",
       "first_seen": "2026-12-26T08:38:43Z",
-      "last_seen": "2026-12-29T02:24:23Z",
+      "last_seen": "2026-12-29T10:02:18Z",
       "score": 7,
       "tags": [
         "크레딧·혜택"
@@ -3035,8 +3110,8 @@
       "published_at": null,
       "snippet": "py page The :free variant allows you to access free versions of models on OpenRouter. Usage Append :free to the ID of a model that has a free entry. :free is a catalog variant , so the free version appears as its own entry in the",
       "first_seen": "2026-12-22T00:34:19Z",
-      "last_seen": "2026-12-29T02:24:23Z",
-      "verified_at": "2026-12-29T02:24:03Z",
+      "last_seen": "2026-12-29T10:02:18Z",
+      "verified_at": "2026-12-29T10:01:37Z",
       "verification": "official_page_text_only",
       "score": 6,
       "tags": [
@@ -3691,83 +3766,8 @@
         "무료정보"
       ],
       "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "bd74f1b8f5f40039498b": {
-      "id": "bd74f1b8f5f40039498b",
-      "source": "AI 활용 갤러리",
-      "title": "뮤즈 왜이리 혜자냐, 무료 요금제도",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=261030&list_num=100&page=2",
-      "published_at": "2026-12-20T07:23:29Z",
-      "snippet": "",
-      "first_seen": "2026-12-20T08:09:20Z",
-      "last_seen": "2026-12-20T08:09:20Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "72aff8ec99d16b372055": {
-      "id": "72aff8ec99d16b372055",
-      "source": "AI 활용 갤러리",
-      "title": "크레딧으로 사용시 검열약화<<이거나오면ㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=261009&list_num=100&page=2",
-      "published_at": "2026-12-20T07:14:35Z",
-      "snippet": "",
-      "first_seen": "2026-12-20T08:09:20Z",
-      "last_seen": "2026-12-20T08:09:20Z",
-      "score": 7,
-      "tags": [
-        "크레딧·혜택"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "6947736c90d6b52136ab": {
-      "id": "6947736c90d6b52136ab",
-      "source": "AI 활용 갤러리",
-      "title": "딥시크 워커 쓰니까 사용량 쌀먹 괜찮네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=259968&list_num=100&page=2",
-      "published_at": "2026-12-19T23:09:30Z",
-      "snippet": "",
-      "first_seen": "2026-12-20T01:55:43Z",
-      "last_seen": "2026-12-20T01:55:43Z",
-      "score": 10,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "7686201efb146fe5dcfc": {
-      "id": "7686201efb146fe5dcfc",
-      "source": "AI 활용 갤러리",
-      "title": "gpt 쓰다가 대학생 1년 무료 받고 나노바나나 쓰는데 이미지를 제대로 못뽑겠어",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=259916&list_num=100&page=1",
-      "published_at": "2026-12-19T22:26:49Z",
-      "snippet": "",
-      "first_seen": "2026-12-19T23:01:07Z",
-      "last_seen": "2026-12-20T01:55:43Z",
-      "score": 6,
-      "tags": [
-        "무료정보"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
-    },
-    "8c3c1257dea5f44ca1e8": {
-      "id": "8c3c1257dea5f44ca1e8",
-      "source": "AI 활용 갤러리",
-      "title": "초기화 언제됐노 어쩐지 크레딧이 안줄어들더니",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=259880&list_num=100&page=1",
-      "published_at": "2026-12-19T22:12:29Z",
-      "snippet": "",
-      "first_seen": "2026-12-19T23:01:07Z",
-      "last_seen": "2026-12-20T01:55:43Z",
-      "score": 7,
-      "tags": [
-        "크레딧·혜택"
-      ],
-      "credibility": "커뮤니티 제보 · 검증 필요"
     }
   },
   "notified": [],
-  "last_checked": "2026-12-29T02:24:23Z"
+  "last_checked": "2026-12-29T10:02:18Z"
 }
