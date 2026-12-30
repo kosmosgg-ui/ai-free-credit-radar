@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -62,6 +62,15 @@ jobs:
           path: site
       - name: Deploy Pages
         id: deployment
+        # GitHub 쪽 일시 오류로 배포만 실패하는 경우가 있어, 실패해도 다음 단계에서 한 번 더 시도
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Retry Deploy Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Report collection failure
         if: steps.collect.outcome == 'failure'
